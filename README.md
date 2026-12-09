@@ -98,6 +98,14 @@ curl -X POST http://localhost:8000/adicionar \
 
 ---
 
+## 🗺️ Arquitetura docker
+O diagrama abaixo mostra como o código da API é transformado em uma imagem Docker, que é então executada em um container, e como uma requisição HTTP do usuário percorre esse caminho até a resposta voltar.
+
+![Diagrama](./docs/processo_container.png)
+
+ Acesse a seção [🗺️ Arquitetura: do código à requisição](./docs/README.md) para entender como o código da API é transformado em uma imagem Docker, que é então executada em um container, e como uma requisição HTTP do usuário percorre esse caminho até a resposta voltar.
+
+
 ## 🐳 Rodando com Docker
 
 O Docker sobe a **API de tarefas** num container, com todas as dependências já instaladas. Você **não precisa** ter Python nem Poetry na sua máquina.

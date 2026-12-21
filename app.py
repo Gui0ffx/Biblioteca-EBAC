@@ -6,6 +6,9 @@ from sqlalchemy import create_engine, String, Boolean, func
 from sqlalchemy.orm import Mapped, mapped_column, sessionmaker, Session, declarative_base
 import os
 import secrets
+from dotenv import load_dotenv
+
+load_dotenv()  # carrega as variáveis do arquivo .env (fora do Docker)
 
 DATABASE_URL = os.getenv("DATABASE_URL")
 if DATABASE_URL is None:
